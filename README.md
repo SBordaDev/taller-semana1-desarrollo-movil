@@ -44,7 +44,7 @@ Antes de ejecutar el proyecto asegúrate de tener instalado:
 Clona el repositorio:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/SBordaDev/taller-semana1-desarrollo-movil
 cd mi-perfil
 ```
 
