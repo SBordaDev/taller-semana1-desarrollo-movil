@@ -1,11 +1,14 @@
 import React from 'react';
-import { View, StyleSheet, ActivityIndicator, Text } from 'react-native';
+import { View, StyleSheet, ActivityIndicator, Text, Pressable } from 'react-native';
 import { ProfileCard } from '../components/ProfileCard';
 import { useProfile } from '../hooks/useProfile';
 import { Colors } from '../constants/Colors';
+import { Animated } from 'react-native';
+import { useCardTilt } from '../hooks/useCardTilt';
 
 export default function App() {
   const { profile, loading } = useProfile();
+  const {tiltStyle, toggleInteraction,} = useCardTilt();
 
   if (loading) {
     return (
@@ -25,9 +28,16 @@ export default function App() {
 
   return (
     <View style={screenStyles.container}>
-      <ProfileCard profile={profile} />
+        <Pressable
+            onPress={toggleInteraction}
+            style={screenStyles.pressable}
+        >
+            <Animated.View style={tiltStyle}>
+                <ProfileCard profile={profile} />
+            </Animated.View>
+        </Pressable>
     </View>
-  );
+);
 }
 
 const screenStyles = StyleSheet.create({
@@ -35,6 +45,10 @@ const screenStyles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
+  },
+  pressable: {
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   centered: {
     flex: 1,

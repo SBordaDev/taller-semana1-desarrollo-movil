@@ -1,6 +1,6 @@
 export const Colors = {
-  primary: '#0A2540', // Azul corporativo profundo
-  secondary: '#00E5FF', // Cian tecnológico (estilo laboratorio)
+  primary: '#0A2540',
+  secondary: '#00E5FF', 
   background: '#F4F7F9',
   cardBackground: '#FFFFFF',
   textPrimary: '#1D2B36',
