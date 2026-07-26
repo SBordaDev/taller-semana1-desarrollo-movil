@@ -1,5 +1,16 @@
 # Credencial Lab
 
+<img width="156.6" height="320" alt="WhatsApp Image 2026-07-25 at 10 03 27 PM" src="https://github.com/user-attachments/assets/d0c53228-f242-4a3c-aa17-12566f7ad6ac" />
+
+<img width="156.6" height="320" alt="WhatsApp Image 2026-07-25 at 10 03 26 PM" src="https://github.com/user-attachments/assets/75ef005a-b18b-41aa-9285-b821c6989e84" />
+
+<img width="156.6" height="320" alt="WhatsApp Image 2026-07-25 at 10 03 27 PM (1)" src="https://github.com/user-attachments/assets/e39da67a-9d29-4492-8be6-840694ed5154" />
+
+<img width="156.6" height="320" alt="WhatsApp Image 2026-07-25 at 10 03 27 PM (2)" src="https://github.com/user-attachments/assets/9c87b26b-8586-4a13-b079-fe9af9f81ead" />
+
+<img width="156.6" height="320" alt="WhatsApp Image 2026-07-25 at 10 03 27 PM (3)" src="https://github.com/user-attachments/assets/e3d06286-e56d-44d3-a14d-c48e3cd07c19" />
+
+
 Aplicación móvil desarrollada con React Native y Expo que presenta una credencial profesional inspirada en un gafete de laboratorio científico. La aplicación implementa una arquitectura modular basada en componentes reutilizables, separación de responsabilidades y una interfaz interactiva que responde al movimiento físico del dispositivo.
 
 ## Características
